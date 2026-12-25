@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Ai Health Care">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18B6AA"/>
+      <stop offset=".55" stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#073F46"/>
+    </linearGradient>
+    <linearGradient id="h" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF6FA8"/>
+      <stop offset="1" stop-color="#BE185D"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <path d="M256 404c-10 0-19-4-26-10C152 328 104 284 104 214c0-50 38-90 86-90 28 0 50 13 66 34 16-21 38-34 66-34 48 0 86 40 86 90 0 70-48 114-126 180-7 6-16 10-26 10z" fill="url(#h)"/>
+  <path d="M140 250h62l22-44 36 92 26-62 18 14h68" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M392 104l10 24 24 10-24 10-10 24-10-24-24-10 24-10z" fill="#fff"/>
+</svg>

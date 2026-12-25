@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ai Health Care — Heart rate check, AI scan and health reminders | App on Google Play</title>
+  <meta name="description" content="Ai Health Care is an Android app on Google Play: check your heart rate with your phone camera, get AI notes on skin, teeth and lab reports, ask health questions and keep daily reminders.">
+  <meta name="google-play-app" content="app-id=com.heath.aicare.pulse.heart">
+  <meta name="theme-color" content="#0F766E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ai Health Care — Android app on Google Play">
+  <meta property="og:description" content="Check your heart rate with your phone camera, scan skin, teeth and lab reports with AI, chat about everyday health and stay on track with reminders.">
+  <meta property="og:image" content="assets/img/screen-home.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Ai Health Care",
+    "operatingSystem": "Android",
+    "applicationCategory": "HealthApplication",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.heath.aicare.pulse.heart",
+    "description": "Check your heart rate with your phone camera, get AI notes on skin, teeth and lab reports, ask everyday health questions and keep daily reminders.",
+    "author": { "@type": "Organization", "name": "ANTAI Studio", "email": "pro.antdev@gmail.com" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How does Ai Health Care measure my heart rate?", "acceptedAnswer": { "@type": "Answer", "text": "Place a fingertip gently over the rear camera and flash. The app reads tiny colour changes in your skin for about 30 seconds and shows a live signal, then gives you a heart rate estimate in BPM that you can label and save." } },
+      { "@type": "Question", "name": "Is Ai Health Care a medical device?", "acceptedAnswer": { "@type": "Answer", "text": "No. Every reading, scan note and chat answer is general wellness information, not a diagnosis. The app shows this clearly on each result and suggests when to speak with a clinician." } },
+      { "@type": "Question", "name": "What can the AI scan look at?", "acceptedAnswer": { "@type": "Answer", "text": "There are three scan types: Skin for a visible area, Teeth and gums, and Document for lab reports. For documents you review the recognised text before it is sent, and each result explains what the AI sees, care tips and when to see a doctor." } },
+      { "@type": "Question", "name": "What happens to the photos I scan?", "acceptedAnswer": { "@type": "Answer", "text": "Only the photo or text you choose is sent for processing, and only after you agree to it. Submitted content is deleted automatically within 7 days and is never used to train AI models." } },
+      { "@type": "Question", "name": "What can I ask in Health chat?", "acceptedAnswer": { "@type": "Answer", "text": "Everyday questions about sleep, breaks, hydration, activity and similar topics. You can listen to an answer, copy it or report it. If a message suggests an emergency, the app points you to your local emergency number." } },
+      { "@type": "Question", "name": "Do reminders work if notifications are turned off?", "acceptedAnswer": { "@type": "Answer", "text": "Your schedules are always saved. If notifications are off, the Reminders screen shows a banner with a Turn on button so you can allow alerts again in one tap." } },
+      { "@type": "Question", "name": "Can Ai Health Care read data from Health Connect?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, if you allow it. The app asks for read access to steps, sleep and heart rate in Health Connect. This data stays out of AI features and you can change the permission at any time." } },
+      { "@type": "Question", "name": "Which languages does the app support?", "acceptedAnswer": { "@type": "Answer", "text": "The interface is available in 11 languages. On first launch the app preselects your phone language when it is supported, and you can switch later in Settings." } },
+      { "@type": "Question", "name": "How do I delete my data?", "acceptedAnswer": { "@type": "Answer", "text": "Email pro.antdev@gmail.com with the subject Delete my data. We complete deletion within 30 days. Full details are in our Privacy Policy." } },
+      { "@type": "Question", "name": "How can I contact support?", "acceptedAnswer": { "@type": "Answer", "text": "Write to ANTAI Studio at pro.antdev@gmail.com. Include your phone model and app version if you are reporting a problem." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><img src="assets/icon.svg" width="36" height="36" alt="Ai Health Care icon">Ai Health Care</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="policies.html">Privacy</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.heath.aicare.pulse.heart" rel="noopener">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+          Health &amp; wellness · Available on Google Play
+        </span>
+        <h1>Check your pulse and daily health <span class="accent">from your phone</span></h1>
+        <p class="lead">Ai Health Care is an Android app that turns your phone camera into a heart rate check, gives AI notes on skin, teeth and lab reports, answers everyday health questions and keeps your reminders in one bright daily feed.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-stack" href="https://play.google.com/store/apps/details?id=com.heath.aicare.pulse.heart" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8.9.6l15.6-9.2c.4-.2.4-.9 0-1.1L4.9 2.2c-.4-.2-.9.1-.9.6z"/></svg>
+            <span><span class="btn-sub">Get it on</span><span class="btn-main">Google Play</span></span>
+          </a>
+          <a class="btn btn-ghost" href="#features">See features</a>
+        </div>
+        <ul class="chips">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>11 languages</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>No sign-up needed</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>Pulse check works offline</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-blob" aria-hidden="true"></div>
+        <div class="phone back"><img src="assets/img/screen-heart-result.webp" width="412" height="915" alt="Heart rate result screen showing 72 BPM with a range bar and Save button" fetchpriority="high" decoding="async"></div>
+        <div class="phone front"><img src="assets/img/screen-home.webp" width="412" height="915" alt="Ai Health Care home feed with heart rate card, AI scan shortcuts, today's reminders and your numbers" fetchpriority="high" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <div class="container">
+    <div class="highlights">
+      <div class="highlight reveal">
+        <span class="icon-tile heart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg></span>
+        <h3>Pulse in 30 seconds</h3>
+        <p>Cover the camera and flash with a fingertip and watch a live signal turn into a BPM estimate.</p>
+      </div>
+      <div class="highlight reveal">
+        <span class="icon-tile indigo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg></span>
+        <h3>Three AI scans</h3>
+        <p>Get plain-language notes on a skin area, your teeth and gums, or the text of a lab report.</p>
+      </div>
+      <div class="highlight reveal">
+        <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+        <h3>Ask anything daily</h3>
+        <p>Health chat answers everyday questions about sleep, breaks, water and activity in clear steps.</p>
+      </div>
+      <div class="highlight reveal">
+        <span class="icon-tile water"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+        <h3>Habits that stick</h3>
+        <p>Water, medicine, walks and pulse checks arrive on time, with quick toggles on the home feed.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why -->
+  <section class="section">
+    <div class="container why">
+      <div class="reveal">
+        <span class="feature-label">Why Ai Health Care</span>
+        <h2>One calm place for the small health habits that add up</h2>
+        <p>Keeping an eye on your health usually means juggling a pulse app, a notes file for blood pressure, a reminder app and a search engine for every small worry. Ai Health Care brings those everyday tasks into one bright feed. You open the app, start a heart rate check from the top card, glance at today's reminders and your latest numbers, and jump to a scan, a chat or sleep sounds without hunting through menus.</p>
+      </div>
+      <ul class="check-list reveal">
+        <li><span class="icon-tile heart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><div><strong>Measuring is the hero</strong><span>The heart rate card sits at the top of Home with your last reading, its context and when you took it.</span></div></li>
+        <li><span class="icon-tile warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></span><div><strong>Honest about its limits</strong><span>Every result is labelled as a wellness estimate, not a diagnosis, with a clear pointer to when you should see a doctor.</span></div></li>
+        <li><span class="icon-tile indigo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><div><strong>You decide what AI sees</strong><span>AI features ask for your consent first, and only the photo or text you choose is sent for processing.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Main features -->
+  <section class="section section-alt" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Features</span>
+        <h2>Everything you need for a daily health check-in</h2>
+        <p>Measure, scan, ask, remember and unwind — each tool is one tap away from the home feed.</p>
+      </div>
+
+      <article class="feature reveal">
+        <div class="feature-media heart"><div class="phone"><img src="assets/img/screen-heart-rate.webp" width="412" height="915" alt="Heart rate measuring screen with a 74 BPM dial, live signal chart and seconds remaining" loading="lazy" decoding="async"></div></div>
+        <div>
+          <span class="feature-label">Heart rate</span>
+          <h3>Check your heart rate with just your phone camera</h3>
+          <p>No extra gadget needed. Rest a fingertip lightly over the rear camera and flash, and Ai Health Care guides you through a short three-step check: prepare, measure and review. A dial counts down the seconds while a live signal card shows whether your reading is clear, so you know right away if you need to press more gently or try again. When it finishes, you see your BPM on a simple range bar.</p>
+          <ul class="bullets">
+            <li>Live BPM, signal quality and time left while you measure — stop at any moment</li>
+            <li>Tag each result as Resting, After exercise or Other and add an optional note</li>
+            <li>See your 7-day average, your usual BPM range and how many readings you have saved</li>
+          </ul>
+          <span class="note">Wellness estimate only. Not for diagnosis.</span>
+        </div>
+      </article>
+
+      <article class="feature reverse reveal">
+        <div class="feature-media indigo"><div class="phone"><img src="assets/img/screen-scan-result.webp" width="412" height="915" alt="Skin scan result with the captured photo, what we see, care tips and when to see a doctor" loading="lazy" decoding="async"></div></div>
+        <div>
+          <span class="feature-label">AI scan</span>
+          <h3>Get clear AI notes on skin, teeth and lab reports</h3>
+          <p>Pick a scan type, frame your photo with the on-screen guide and let the app check focus and light before anything is sent. A few moments later you get a calm, structured note: what the AI can see in the picture, practical care tips and the signs that mean it is time to talk to a clinician. From there you can scan again or ask follow-up questions in Health chat.</p>
+          <ul class="bullets">
+            <li>Three scan types: Skin for a visible area, Teeth &amp; gums, and Document for lab reports</li>
+            <li>For documents, review and correct the recognised text first — unreadable parts are highlighted, never guessed</li>
+            <li>Results are saved on your phone, ready to share, delete or discuss with a doctor</li>
+          </ul>
+          <span class="note">For general information. Ask a doctor about health concerns.</span>
+        </div>
+      </article>
+
+      <article class="feature reveal">
+        <div class="feature-media"><div class="phone"><img src="assets/img/screen-chat.webp" width="412" height="915" alt="Health chat with a question about taking breaks and an AI answer with listen, copy and report options" loading="lazy" decoding="async"></div></div>
+        <div>
+          <span class="feature-label">Health chat</span>
+          <h3>Ask everyday health questions and get practical steps</h3>
+          <p>Wondering how to fit breaks into a busy afternoon, sleep a little better or drink more water? Type your question in Health chat and get a short, friendly answer broken into steps you can act on today. When it makes sense, answers include a "When to see a doctor" box so you never mistake general guidance for medical advice.</p>
+          <ul class="bullets">
+            <li>Optionally share your age and gender with one switch for more relevant answers</li>
+            <li>Listen to an answer read aloud, copy it, or report it if something looks wrong</li>
+            <li>Emergency signs are always recognised, with a direct prompt to call your local emergency number</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature reverse reveal">
+        <div class="feature-media water"><div class="phone"><img src="assets/img/screen-reminders.webp" width="412" height="915" alt="Reminders list with drink water, vitamin D, a short walk and heart rate check, each with an on-off switch" loading="lazy" decoding="async"></div></div>
+        <div>
+          <span class="feature-label">Reminders</span>
+          <h3>Never miss water, medicine or a quick walk</h3>
+          <p>Set gentle reminders for the routines that matter to you and let the app keep track of the timing. The next scheduled reminder sits in a highlighted card, and every reminder has its own switch so you can pause one without deleting it. On the home feed, tap +1 to log another glass of water and watch the daily bar fill up.</p>
+          <ul class="bullets">
+            <li>Four reminder types: drink water, medicine, activity and heart rate checks</li>
+            <li>Choose a name, time, repeat days and a note such as "After dinner"</li>
+            <li>A clear banner lets you turn notifications back on if they are switched off</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature reveal">
+        <div class="feature-media"><div class="phone"><img src="assets/img/screen-health-log.webp" width="412" height="915" alt="Health log with a 7-day blood pressure chart, latest reading and recent entries" loading="lazy" decoding="async"></div></div>
+        <div>
+          <span class="feature-label">Health log</span>
+          <h3>Track readings from your own devices over time</h3>
+          <p>Own a blood pressure monitor, a glucose meter or a bathroom scale? Write your readings into the Health log and Ai Health Care turns them into easy charts. Switch between 7, 30 and 90 days to spot trends, compare your latest value with your average and keep a tidy history you can bring to your next check-up.</p>
+          <ul class="bullets">
+            <li>Log blood pressure, glucose and weight with the right units and in-field limits</li>
+            <li>Charts for 7, 30 or 90 days, with systolic and diastolic lines for blood pressure</li>
+            <li>Add the date, time and a note — like "after coffee" — to every entry</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature reverse reveal">
+        <div class="feature-media indigo"><div class="phone"><img src="assets/img/screen-sleep-sounds.webp" width="412" height="915" alt="Sleep sounds player with rain on leaves playing, a sleep timer and a grid of six sounds" loading="lazy" decoding="async"></div></div>
+        <div>
+          <span class="feature-label">Sleep sounds</span>
+          <h3>Wind down with calming sounds and a sleep timer</h3>
+          <p>Good days start with good nights. Choose a soothing sound, set a timer and put your phone down — playback continues with the screen off and fades out when the timer ends, so nothing keeps running all night.</p>
+          <ul class="bullets">
+            <li>Six sounds: Rain on leaves, Ocean waves, Forest night, White noise, Fan hum and Campfire</li>
+            <li>Plays in the background while your screen is off</li>
+            <li>Sleep timer with a countdown right on the now-playing card</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- More features -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">More features</span>
+        <h2>Small tools that keep you on track</h2>
+        <p>Extras that make the daily routine easier to keep.</p>
+      </div>
+      <div class="cards four">
+        <div class="card reveal">
+          <span class="icon-tile indigo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+          <h3>Habit check-in</h3>
+          <p>Answer eight quick questions on sleep, activity, eating and stress, then turn the summary into reminders in one tap.</p>
+        </div>
+        <div class="card reveal">
+          <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg></span>
+          <h3>Daily home feed</h3>
+          <p>Your last pulse, scan shortcuts, today's reminders and latest numbers in one scrolling feed with four simple tabs.</p>
+        </div>
+        <div class="card reveal">
+          <span class="icon-tile warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l4 2"/></svg></span>
+          <h3>History</h3>
+          <p>Find every measurement, scan and check-in by date, filter by type and delete any entry you no longer need.</p>
+        </div>
+        <div class="card reveal">
+          <span class="icon-tile heart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></span>
+          <h3>Health Connect</h3>
+          <p>Allow read access to steps, sleep and heart rate from Health Connect; this data is never sent to AI features.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section section-alt" id="how-it-works">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">How it works</span>
+        <h2>Start your first check in under a minute</h2>
+        <p>Three simple steps from download to your first saved reading.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <span class="step-num">1</span>
+          <h3>Install and set up</h3>
+          <p>Get Ai Health Care from Google Play, choose your language, and add your birth year. You decide separately whether AI features may process your data.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step-num">2</span>
+          <h3>Measure your pulse</h3>
+          <p>Tap Start measuring on the home card, cover the rear camera and flash with a fingertip, and hold still for about 30 seconds.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step-num">3</span>
+          <h3>Save and build habits</h3>
+          <p>Label the result, save it to your history, then add reminders, log readings or try a scan whenever you are ready.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Made for -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Made for</span>
+        <h2>Built for everyday routines</h2>
+        <p>Whether you are tracking numbers or just building better habits.</p>
+      </div>
+      <div class="cards four">
+        <div class="card reveal">
+          <span class="icon-tile heart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
+          <h3>Pulse watchers</h3>
+          <p>Take a quick reading at rest or after a workout, tag the moment and compare it with your 7-day average without wearing a band.</p>
+        </div>
+        <div class="card reveal">
+          <span class="icon-tile water"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span>
+          <h3>Home monitor owners</h3>
+          <p>Write down blood pressure, glucose or weight from your own devices and see the trend over 7, 30 or 90 days in clear charts.</p>
+        </div>
+        <div class="card reveal">
+          <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+          <h3>Busy people</h3>
+          <p>Let reminders handle water, medicine and short walks, and use Health chat for quick, practical tips between meetings.</p>
+        </div>
+        <div class="card reveal">
+          <span class="icon-tile indigo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg></span>
+          <h3>Light sleepers</h3>
+          <p>Play rain, ocean or white noise with the screen off and let the sleep timer stop the sound once you have drifted off.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots -->
+  <section class="section section-alt" id="screenshots">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Screenshots</span>
+        <h2>Take a look inside the app</h2>
+        <p>A light, friendly design with big numbers and clear labels.</p>
+      </div>
+      <div class="gallery" tabindex="0" aria-label="App screenshots">
+        <figure><div class="phone"><img src="assets/img/screen-home.webp" width="412" height="915" alt="Home feed" loading="lazy" decoding="async"></div><figcaption>Your daily feed</figcaption></figure>
+        <figure><div class="phone"><img src="assets/img/screen-heart-result.webp" width="412" height="915" alt="Heart rate result" loading="lazy" decoding="async"></div><figcaption>Heart rate result</figcaption></figure>
+        <figure><div class="phone"><img src="assets/img/screen-ai-scan.webp" width="412" height="915" alt="Choose an AI scan type" loading="lazy" decoding="async"></div><figcaption>Choose a scan type</figcaption></figure>
+        <figure><div class="phone"><img src="assets/img/screen-habits.webp" width="412" height="915" alt="Habit check-in summary" loading="lazy" decoding="async"></div><figcaption>Habit check-in summary</figcaption></figure>
+        <figure><div class="phone"><img src="assets/img/screen-health-log.webp" width="412" height="915" alt="Health log charts" loading="lazy" decoding="async"></div><figcaption>Health log charts</figcaption></figure>
+        <figure><div class="phone"><img src="assets/img/screen-sleep-sounds.webp" width="412" height="915" alt="Sleep sounds" loading="lazy" decoding="async"></div><figcaption>Sleep sounds and timer</figcaption></figure>
+        <figure><div class="phone"><img src="assets/img/screen-chat.webp" width="412" height="915" alt="Health chat" loading="lazy" decoding="async"></div><figcaption>Everyday health chat</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy -->
+  <section class="section">
+    <div class="container">
+      <div class="privacy-band reveal">
+        <div>
+          <h2>Your health data, your choice</h2>
+          <p>Ai Health Care asks before AI features process anything and keeps the rest of the app useful even if you say no. Read the full details in our <a href="policies.html">Privacy Policy</a>.</p>
+        </div>
+        <ul class="privacy-points">
+          <li><strong>Only what you choose</strong>Scans send only the photo or text you pick, after you agree.</li>
+          <li><strong>Deleted within 7 days</strong>Photos and text you submit are removed automatically.</li>
+          <li><strong>Never used for training</strong>Your data and results are not used to train AI models, and we do not sell personal information.</li>
+          <li><strong>Delete any time</strong>Ask us to erase your data and we complete it within 30 days. <a href="policies.html#delete-data">How to delete</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>Frequently asked questions</h2>
+        <p>Quick answers about measuring, scanning and your privacy.</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>How does Ai Health Care measure my heart rate?</summary>
+          <p>Place a fingertip gently over the rear camera and flash. The app reads tiny colour changes in your skin for about 30 seconds and shows a live signal, then gives you a heart rate estimate in BPM that you can label and save.</p>
+        </details>
+        <details>
+          <summary>Is Ai Health Care a medical device?</summary>
+          <p>No. Every reading, scan note and chat answer is general wellness information, not a diagnosis. The app shows this clearly on each result and suggests when to speak with a clinician.</p>
+        </details>
+        <details>
+          <summary>What can the AI scan look at?</summary>
+          <p>There are three scan types: Skin for a visible area, Teeth and gums, and Document for lab reports. For documents you review the recognised text before it is sent, and each result explains what the AI sees, care tips and when to see a doctor.</p>
+        </details>
+        <details>
+          <summary>What happens to the photos I scan?</summary>
+          <p>Only the photo or text you choose is sent for processing, and only after you agree to it. Submitted content is deleted automatically within 7 days and is never used to train AI models.</p>
+        </details>
+        <details>
+          <summary>What can I ask in Health chat?</summary>
+          <p>Everyday questions about sleep, breaks, hydration, activity and similar topics. You can listen to an answer, copy it or report it. If a message suggests an emergency, the app points you to your local emergency number.</p>
+        </details>
+        <details>
+          <summary>Do reminders work if notifications are turned off?</summary>
+          <p>Your schedules are always saved. If notifications are off, the Reminders screen shows a banner with a Turn on button so you can allow alerts again in one tap.</p>
+        </details>
+        <details>
+          <summary>Can Ai Health Care read data from Health Connect?</summary>
+          <p>Yes, if you allow it. The app asks for read access to steps, sleep and heart rate in Health Connect. This data stays out of AI features and you can change the permission at any time.</p>
+        </details>
+        <details>
+          <summary>Which languages does the app support?</summary>
+          <p>The interface is available in 11 languages. On first launch the app preselects your phone language when it is supported, and you can switch later in Settings.</p>
+        </details>
+        <details>
+          <summary>How do I delete my data?</summary>
+          <p>Email <a href="mailto:pro.antdev@gmail.com?subject=Delete%20my%20data">pro.antdev@gmail.com</a> with the subject "Delete my data". We complete deletion within 30 days. Full details are in our <a href="policies.html#delete-data">Privacy Policy</a>.</p>
+        </details>
+        <details>
+          <summary>How can I contact support?</summary>
+          <p>Write to ANTAI Studio at <a href="mailto:pro.antdev@gmail.com">pro.antdev@gmail.com</a>. Include your phone model and app version if you are reporting a problem.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-box reveal">
+        <h2>Contact us</h2>
+        <p>Questions, feedback or a problem with the app? The ANTAI Studio team reads every message.</p>
+        <a class="email" href="mailto:pro.antdev@gmail.com">pro.antdev@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="cta" id="download">
+    <div class="container">
+      <img src="assets/icon.svg" width="76" height="76" alt="Ai Health Care icon" loading="lazy">
+      <h2>Start your daily health check-in</h2>
+      <p>Get Ai Health Care for Android on Google Play and take your first heart rate reading today.</p>
+      <a class="btn btn-light btn-stack" href="https://play.google.com/store/apps/details?id=com.heath.aicare.pulse.heart" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8.9.6l15.6-9.2c.4-.2.4-.9 0-1.1L4.9 2.2c-.4-.2-.9.1-.9.6z"/></svg>
+        <span><span class="btn-sub">Get it on</span><span class="btn-main">Google Play</span></span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/icon.svg" width="36" height="36" alt="">Ai Health Care</a>
+        <p>Heart rate checks, AI scans, health chat and reminders in one Android app.</p>
+      </div>
+      <div>
+        <h4>App</h4>
+        <ul>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#how-it-works">How it works</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="policies.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="policies.html#delete-data">Delete your data</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="mailto:pro.antdev@gmail.com">pro.antdev@gmail.com</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.heath.aicare.pulse.heart" rel="noopener">Get it on Google Play</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ANTAI Studio. All rights reserved.</span>
+      <span>Ai Health Care provides wellness information only and is not a medical device.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
